@@ -36,4 +36,25 @@ git commit -m "feat: descripción del cambio"
 git push origin feature/nombre-rama
 
 6. Crear Pull Request a develop
+
+
    
+##  Setup rápido del proyecto
+
+### 1. Clonar repositorio
+git clone https://github.com/MrRoboot1399/Proyecto-Scrumm.git
+cd proyecto-scrum
+
+### 2. Backend
+cd scrum-backend
+npm install
+npm run dev
+
+Servidor: http://localhost:3000
+
+### 3. Frontend
+cd scrum-frontend
+npm install
+npm run dev
+
+Frontend: http://localhost:5173
